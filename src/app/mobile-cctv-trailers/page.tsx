@@ -18,7 +18,7 @@ import { TrailerCta } from "@/components/trailers/TrailerCta";
 export const metadata: Metadata = buildMetadata({
   title: "Mobile CCTV Trailers & Trailer Hire",
   description:
-    "Solar-powered mobile CCTV trailers for sale or hire across Australia. Ideal for construction site CCTV and temporary site security — deployed in minutes, monitored remotely.",
+    "Mobile CCTV trailers for sale or hire across Australia. Solar-powered, deployed in minutes with no mains power, and monitored remotely.",
   path: "/mobile-cctv-trailers",
   image: {
     src: "/images/mobile-cctv-trailers.jpg",

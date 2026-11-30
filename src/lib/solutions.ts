@@ -49,7 +49,7 @@ export const solutions: Solution[] = [
     navLabel: "Construction Sites",
     metaTitle: "CCTV Security For Construction Sites",
     metaDescription:
-      "Mobile CCTV trailers for construction site security — deter theft, vandalism and copper theft with rapidly deployed, solar-powered surveillance. Sale or hire, Australia-wide.",
+      "Deter theft, vandalism and copper theft on construction sites with rapidly deployed, solar-powered surveillance that needs no mains power. Sale or hire, Australia-wide.",
     heroEyebrow: "For Construction Sites",
     heroTitle: "Protect Your Construction Site",
     heroDescription:
@@ -79,9 +79,9 @@ export const solutions: Solution[] = [
       {
         title: "Mobile CCTV Trailers",
         description:
-          "Solar-powered, towable surveillance trailers with 360° camera coverage, PIR detection and remote live access — deployed in minutes, no mains power required.",
+          "For most building sites the answer is a mobile CCTV trailer: it covers the whole site and goes up in minutes without mains power. Specifications, hire and purchase are on the trailer page.",
         href: "/mobile-cctv-trailers",
-        cta: "Explore Trailers",
+        cta: "Mobile CCTV trailer hire",
         image: "/images/mine-cam-cctv.jpg",
         imageAlt: "Mobile CCTV trailer camera deployed on a construction site",
       },
@@ -107,12 +107,12 @@ export const solutions: Solution[] = [
       {
         question: "Do we need mains power on site?",
         answer:
-          "No — every trailer runs on 100% solar with a diesel generator for emergency backup, so it operates for months without a power connection.",
+          "No. The equipment runs on solar power with emergency backup, so it can operate for months without a power connection.",
       },
       {
-        question: "Can the trailer be moved as the site progresses?",
+        question: "Can the cameras be moved as the site progresses?",
         answer:
-          "Yes — it's towable by any vehicle and can be relocated by a single operator in minutes as work areas change.",
+          "Yes. It can be moved by a single operator in minutes as work areas change.",
       },
       {
         question: "Is it hire or purchase?",
@@ -127,7 +127,7 @@ export const solutions: Solution[] = [
     ],
     finalCtaHeading: "Ready To Secure Your Site?",
     finalCtaDescription:
-      "Tell us about your construction site and we'll recommend the right trailer or pole camera setup.",
+      "Tell us about your construction site and we'll recommend the right setup.",
     finalCtaButtonLabel: "Book A Site Security Assessment",
   },
   {
@@ -175,9 +175,9 @@ export const solutions: Solution[] = [
       {
         title: "Mobile CCTV Trailers",
         description:
-          "For larger vacant sites — solar-powered, towable surveillance with 360° camera coverage and remote live access.",
+          "Larger vacant sites, such as empty commercial lots or evacuated areas, are better covered by a mobile CCTV trailer. See the trailer page for details on hire and purchase.",
         href: "/mobile-cctv-trailers",
-        cta: "Explore Trailers",
+        cta: "Mobile CCTV trailer hire",
         image: "/images/mobile-cctv-trailers.jpg",
         imageAlt: "Mobile CCTV trailer with solar panels and camera mast",
       },
@@ -196,7 +196,7 @@ export const solutions: Solution[] = [
       {
         question: "Does the property need power for this to work?",
         answer:
-          "No — both the trailer and the pole camera run entirely on solar power, so a fully disconnected property is not a problem.",
+          "No. The equipment runs entirely on solar power, so a fully disconnected property is not a problem.",
       },
       {
         question: "Can it monitor a property with no one on site?",
@@ -206,7 +206,7 @@ export const solutions: Solution[] = [
       {
         question: "How quickly can it be deployed?",
         answer:
-          "Trailers are towable and set up by a single operator in minutes; pole cameras are similarly fast to install on an existing pole or a supplied mount.",
+          "Equipment is set up by a single operator in minutes, on an existing pole, a supplied mount, or as a trailer on site.",
       },
       {
         question: "Is this available for short-term hire?",
@@ -216,7 +216,7 @@ export const solutions: Solution[] = [
     ],
     finalCtaHeading: "Have A Vacant Property To Protect?",
     finalCtaDescription:
-      "Tell us about the property and we'll recommend the right setup — pole camera, trailer, or a mix of both.",
+      "Tell us about the property and we'll recommend the right setup.",
     finalCtaButtonLabel: "Request A Security Recommendation",
   },
   {

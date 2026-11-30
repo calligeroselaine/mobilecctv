@@ -66,7 +66,7 @@ export default function ApplicationsPage() {
                   href={app.relatedProductPath}
                   className="inline-flex items-center gap-1.5 font-semibold text-brand hover:text-brand-dark"
                 >
-                  View {app.relatedProductLabel}
+                  {app.relatedProductLabel}
                   <ArrowRight className="h-4 w-4" />
                 </Link>
                 {app.relatedPostSlug && (

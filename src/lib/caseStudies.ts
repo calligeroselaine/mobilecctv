@@ -253,7 +253,7 @@ export const caseStudyCategories: CaseStudyCategory[] = [
       },
       {
         icon: Calendar,
-        value: "7 years",
+        value: "9 years",
         label: "Supporting Ramadan Nights",
       },
       {
@@ -287,7 +287,7 @@ export const caseStudyCategories: CaseStudyCategory[] = [
           "All 31 nights were delivered with no major incidents. The value of real-time visibility was particularly clear when an approaching weather front was identified through the CCTV network. Resources could be deployed quickly to manage the situation before it escalated.",
         resultHighlight: "All 31 nights were delivered with no major incidents.",
         whyTheyCameBack:
-          "2025 marked the seventh year Mobile CCTV Solutions had been engaged for the event.",
+          "Mobile CCTV Solutions has now been engaged for the event for nine years.",
         image: "/images/case-study-ramadan-nights.jpg",
         imageAlt: "CCTV trailer at the Ramadan Nights street festival with Lakemba Nights signage",
       },

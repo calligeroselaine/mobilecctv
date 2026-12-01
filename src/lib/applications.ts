@@ -33,7 +33,7 @@ export const applications: Application[] = [
     slug: "events",
     title: "Events & Festivals",
     description:
-      "Festivals and outdoor events of any size need coverage that goes up quickly and comes down again — from local council days to Sydney's largest annual gatherings, including five consecutive years securing the Lakemba Nights Ramadan Festival for a South West Sydney Council.",
+      "Festivals and outdoor events of any size need coverage that goes up quickly and comes down again — from local council days to Sydney's largest annual gatherings, including nine years securing the Lakemba Nights Ramadan Festival for a South West Sydney Council.",
     image: "/images/pole-camera-event-security.jpg",
     imageAlt: "Mobi Pole Cam providing event security coverage",
     relatedPostSlug: "securing-the-granny-smith-festival-with-mobile-cctv-solutions",

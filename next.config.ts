@@ -23,6 +23,7 @@ const nextConfig: NextConfig = {
       { source: "/about-mobile-cctv-solutions", destination: "/about", permanent: true },
       { source: "/trailer-camera", destination: "/mobile-cctv-trailers", permanent: true },
       { source: "/contact-us", destination: "/contact", permanent: true },
+      { source: "/mobile-operations-centre", destination: "/mobile-command-centre", permanent: true },
 
       // Old broken/orphaned pages (client confirmed redundant) — sent to
       // the closest live equivalent instead of left 404

@@ -29,7 +29,7 @@ import {
 } from "lucide-react";
 
 /**
- * Content for /mobile-operations-centre — ported from the Claude Design
+ * Content for /mobile-command-centre — ported from the Claude Design
  * handoff (design_handoff_mobile_operations_centre/content.json + the
  * narrative copy in the reference prototype HTML). Nothing here is
  * invented: copy, stats and FAQ answers are the client-approved wording

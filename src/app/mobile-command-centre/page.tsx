@@ -19,7 +19,7 @@ export const metadata: Metadata = buildMetadata({
   title: "Mobile Operations Centre — Event & Site Command Room Hire",
   description:
     "A secure, self-contained mobile operations centre for events, councils and remote sites — fingerprint access, Starlink connectivity, bathroom facilities and hydraulic stabilisers. Available for hire, Australia-wide.",
-  path: "/mobile-operations-centre",
+  path: "/mobile-command-centre",
   image: {
     src: mocImages.heroExterior,
     width: 2000,

@@ -55,7 +55,7 @@ export type NavLink = {
 export const primaryNav: NavLink[] = [
   { label: "Mobile CCTV Trailers", href: "/mobile-cctv-trailers" },
   { label: "Pole Cameras", href: "/pole-cameras" },
-  { label: "Temporary CCTV for Events", href: "/mobile-operations-centre" },
+  { label: "Temporary CCTV for Events", href: "/mobile-command-centre" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },
 ];
@@ -71,7 +71,7 @@ export const footerNav: NavLink[] = [
 export const productNav: NavLink[] = [
   { label: "Mobile CCTV Trailers", href: "/mobile-cctv-trailers" },
   { label: "Pole Cameras", href: "/pole-cameras" },
-  { label: "Mobile Operations Centre", href: "/mobile-operations-centre" },
+  { label: "Mobile Operations Centre", href: "/mobile-command-centre" },
 ];
 
 /** Footer legal/utility links. Login is intentionally excluded site-wide. */

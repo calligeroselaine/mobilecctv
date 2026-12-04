@@ -33,7 +33,7 @@ export const caseStudiesIndex: CaseStudyIndexEntry[] = [
       "All 31 nights were delivered with no major incidents. Mobile CCTV Solutions has been repeatedly engaged to support Ramadan Nights.",
     image: "/images/case-study-ramadan-nights.jpg",
     imageAlt: "Ramadan Nights market crowd on Haldon Street, Lakemba, with a Mobile CCTV Solutions camera tower overlooking the street",
-    href: "/mobile-operations-centre#ramadan",
+    href: "/mobile-command-centre#ramadan",
   },
   {
     slug: "bathurst-1000-control-room",
@@ -45,7 +45,7 @@ export const caseStudiesIndex: CaseStudyIndexEntry[] = [
       "The Mobile Operations Centre became the security team's operational home base throughout the event. Guardian Venue Management is a repeat customer.",
     image: "/images/case-study-bathurst-1000.jpg",
     imageAlt: "Mobile CCTV Solutions camera trailer deployed on a hill overlooking Mount Panorama, Bathurst",
-    href: "/mobile-operations-centre#bathurst",
+    href: "/mobile-command-centre#bathurst",
   },
   {
     slug: "adco-constructions",

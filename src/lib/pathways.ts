@@ -44,7 +44,7 @@ export const pathways: Pathway[] = [
   },
   {
     slug: "temporary-cctv-for-events",
-    href: "/mobile-operations-centre",
+    href: "/mobile-command-centre",
     icon: CalendarClock,
     eyebrow: "Explore",
     heading: "Temporary CCTV For Events",

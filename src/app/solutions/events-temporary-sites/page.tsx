@@ -45,7 +45,7 @@ export default function EventsTemporarySitesPage() {
             title="See the full walkthrough, deployments and FAQ"
             align="center"
           />
-          <Button href="/mobile-operations-centre" className="mt-2">
+          <Button href="/mobile-command-centre" className="mt-2">
             Explore the Mobile Operations Centre <ArrowRight className="h-4 w-4" />
           </Button>
         </div>
